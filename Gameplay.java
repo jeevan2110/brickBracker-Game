@@ -33,7 +33,7 @@ public class Gameplay extends JPanel implements KeyListener, ActionListener {
 
     public void paint(Graphics g) {
         // background
-        g.setColor(Color.black);
+        g.setColor(Color.green);
         g.fillRect(1, 1, 692, 592);
 
         // draw map
@@ -41,7 +41,7 @@ public class Gameplay extends JPanel implements KeyListener, ActionListener {
         map.draw(g2d);
 
         // borders
-        g.setColor(Color.yellow);
+        g.setColor(Color.black);
         g.fillRect(0, 0, 3, 592);
         g.fillRect(0, 0, 692, 3);
         g.fillRect(691, 0, 3, 592);
@@ -52,18 +52,18 @@ public class Gameplay extends JPanel implements KeyListener, ActionListener {
         g.drawString("" + score, 590, 30);
 
         // paddle
-        g.setColor(Color.green);
+        g.setColor(Color.orange);
         g.fillRect(playerX, 550, 100, 8);
 
         // ball
-        g.setColor(Color.yellow);
+        g.setColor(Color.red);
         g.fillOval(ballposX, ballposY, 20, 20);
 
         if (totalBricks <= 0) {
             play = false;
             ballXdir = 0;
             ballYdir = 0;
-            g.setColor(Color.RED);
+            g.setColor(Color.yellow);
             g.setFont(new Font("serif", Font.BOLD, 30));
             g.drawString("You Won!", 260, 300);
 
